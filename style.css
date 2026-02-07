@@ -1,0 +1,237 @@
+@font-face {
+    font-family: 'Jenthil';
+    src: url('./fonts/Jenthill\ DEMO.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Mosk';
+    src: url('./fonts/Mosk\ Bold\ 700.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Saphion';
+    src: url('./fonts/SaphionLight_Demo.otf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Mosk';
+    src: url('./fonts/Mosk\ Ultra-Bold\ 900.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+section{
+    padding: 0%;
+
+}
+
+body{
+    background-color: #2e2c30;
+}
+.main-box{
+    background-color: #774069;
+}
+
+.layout {
+    position: relative;
+}
+
+.main {
+    position: relative;   
+    top: 0;
+    left: 0;
+    width: 32%;
+    height: 100vh;
+    background-color: #2e2c30;
+}
+
+.svg-image {
+    position: absolute;
+    top: 0;
+    left: 160px;
+    width: 670px;
+    z-index: 20;
+    pointer-events: none;
+
+}
+
+.navbar {
+    position: relative;
+    z-index: 5;
+}
+
+.nav-left {
+    position: relative;
+    width: 32%;
+    background-color: #2e2c30;   /* left color */
+    padding-top: 20px;
+}
+
+.nav-right {
+    position: relative;
+    background-color: #774069;
+    padding-top: 20px;
+}
+
+
+.navbar-dark .navbar-brand{
+    color: #b1b1d8 !important;
+    font-size: 50px;
+    font-family: 'Jenthil', sans-serif;
+    position: relative;
+    left: 30px;
+
+}
+.navbar-dark .nav-link{
+    color: white;
+    font-family: 'Mosk', sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20px;
+    letter-spacing: 0.1rem;
+
+}
+
+.title{
+    position: absolute;
+    top:28%;
+    left: 50%;
+    color: white;
+}
+.text h1{
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size:25px ;
+}
+.para{
+    position: absolute;
+    top:33%;
+    left: 50%;
+    width: 650px;
+    font-size: 80px;
+    font-style: normal;
+    font-family:'Mosk';
+    font-weight: bold;
+    color: white;
+    line-height: 100px;
+    letter-spacing: 0.1rem;
+}
+.fun{
+    font-family: "Rubik Moonrocks", sans-serif;
+}
+.highlight {
+    position: relative;
+    cursor: pointer;
+}
+
+.highlight::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #ff4da6;
+    transition: width 0.3s ease;
+}
+
+.highlight:hover::after {
+    width: 100%;
+}
+
+.hero{
+    margin-top: 45px;
+    
+}
+
+.second{
+    background-color: #4c3a69e6;
+    width: 100%;
+    color: white;
+}
+.second h1{
+    color: white !important;
+}
+
+.skills{
+    background-color:#2a2339;
+    color: white;
+    padding-bottom: 0%;
+    margin: 0%;
+}
+.colo h3{
+    color: white !important;
+}
+
+.icon-square {
+    width: 2rem;
+    height: 2rem;
+    border-radius: .75rem;
+}
+.colo2{
+   color: white; 
+   margin: 0%;
+   padding: 0%;
+}
+
+.contact{
+
+    background-color:#774069;
+
+    
+}
+.last{
+    position:relative;
+    top:0%;
+    padding: 0%;
+    margin: 0%;
+    color: whitesmoke;
+}
+.last h1{
+    color: white !important;
+}
+.hey{
+  font-family: "Caveat", cursive;
+  font-weight: bold;
+  font-size: 30px;
+}
+.social{
+    margin-bottom: 30px;
+    letter-spacing: 0.1rem;
+    word-spacing: 0.6rem;
+    margin: 10px 20px;
+}
+
+
+.hover{
+    color: aliceblue;
+    transition: color 0.3s; 
+}
+
+.hover:hover {
+  color:#2a2339; 
+}
+
+.bottom-container {
+    background-color:#2e2c30;
+    padding: 50px 0 20px;
+}
+div {
+    display: block;
+}
+
+@media (max-width: 1200px) {
+  #section1 {
+    display: none;  
+  }
+}
+
+.copyright{
+    display: flex;
+    justify-content: center;
+    color: white;
+}
